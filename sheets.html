@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sheet Musics | NimbloDINO — Be Simple, Be Nimble</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="lang-switch">
+      <button class="lang-btn active" onclick="setLanguage(event, 'en')">English</button>
+      <button class="lang-btn" onclick="setLanguage(event, 'ko')">한국어</button>
+    </div>
+    <div class="brand-header">
+      <img src="NimbloDINO_dinosaur_V3_circular.png" alt="NimbloDINO Logo" class="brand-logo" onerror="this.style.display='none'">
+      <h1 class="brand-title">NimbloDINO</h1>
+      <p class="brand-subtitle" data-en="Be Simple, Be Nimble — Music, Folktales & Sciences" data-ko="Be Simple, Be Nimble — 음악, 전래동화 및 수학·과학 배움터">Be Simple, Be Nimble — Music, Folktales & Sciences</p>
+    </div>
+    <nav>
+      <a href="index.html" class="nav-link" data-en="Home" data-ko="홈">Home</a>
+      <a href="about.html" class="nav-link" data-en="About" data-ko="소개">About</a>
+      <a href="arrangements.html" class="nav-link" data-en="Arrangements" data-ko="편곡 & 연주">Arrangements</a>
+      <a href="sheets.html" class="nav-link active" data-en="Sheet Musics" data-ko="악보 자료실">Sheet Musics</a>
+      <a href="stories.html" class="nav-link" data-en="Folktale Corner" data-ko="전래동화 이야기">Folktale Corner</a>
+      <a href="math-science.html" class="nav-link" data-en="Math & Science" data-ko="수학 & 과학">Math & Science</a>
+      <a href="contact.html" class="nav-link" data-en="Contact Me" data-ko="문의하기">Contact Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="section-header">
+      <h2 data-en="Sheet Music Catalog" data-ko="NimbloDINO 악보 자료실">Sheet Music Catalog</h2>
+      <div class="divider"></div>
+      <p style="max-width: 680px; margin: 0 auto;" data-en="All scores are transcribed and arranged from scratch by NimbloDINO. Choose your preferred global or Korean sheet music platform below." data-ko="모든 악보는 NimbloDINO가 처음부터 직접 채보·편곡하여 제작했습니다. 원하시는 글로벌 또는 국내 악보 사이트에서 바로 만나보세요.">
+        All scores are transcribed and arranged from scratch by NimbloDINO. Choose your preferred global or Korean sheet music platform below.
+      </p>
+    </div>
+
+    <div class="filter-bar">
+      <a href="https://sheetmusicdirect.com" target="_blank" class="btn" style="margin-top:0;">Sheet Music Direct</a>
+      <a href="https://sheetmusicplus.com" target="_blank" class="btn btn-outline" style="margin-top:0;">Sheet Music Plus</a>
+      <a href="https://mymusicsheet.com" target="_blank" class="btn btn-outline" style="margin-top:0;">mymusicsheet (Global)</a>
+      <a href="https://mapianist.com" target="_blank" class="btn btn-outline" style="margin-top:0;">마음만은 피아니스트 (KR)</a>
+    </div>
+
+    <div class="table-wrap">
+      <table class="sheet-table">
+        <thead>
+          <tr>
+            <th>Song Title / 곡명</th>
+            <th>Instrument / 악기</th>
+            <th>Difficulty / 난이도</th>
+            <th>Official Links / 악보 바로가기</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Danse Mot Var (Rolf Løvland)</strong></td>
+            <td>Piano Solo</td>
+            <td>Intermediate</td>
+            <td>
+              <a href="https://sheetmusicdirect.com" target="_blank" class="btn" style="margin-top:0;">Sheet Music Direct</a>
+              <a href="https://sheetmusicplus.com" target="_blank" class="btn btn-outline" style="margin-top:0;">Sheet Music Plus</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>The Divine Move / 신의 한 수 (Hwarang OST)</strong></td>
+            <td>Piano Solo</td>
+            <td>Easy / Intermediate</td>
+            <td>
+              <a href="https://mymusicsheet.com" target="_blank" class="btn" style="margin-top:0;">mymusicsheet (EN)</a>
+              <a href="https://mapianist.com" target="_blank" class="btn btn-outline" style="margin-top:0;">Mapianist (KR)</a>
+            </td>
+          </tr>
+          <tr>
+            <td><strong>Classical & Traditional Duet Series</strong></td>
+            <td>Violin & Piano</td>
+            <td>Intermediate</td>
+            <td>
+              <a href="https://sheetmusicdirect.com" target="_blank" class="btn" style="margin-top:0;">View Score</a>
+              <a href="arrangements.html" class="btn btn-outline" style="margin-top:0;">Watch Video</a>
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="banner-box">
+      <h3 style="font-size: 1.65rem;" data-en="Looking for a Custom Transcription?" data-ko="원하시는 곡의 악보가 없나요?">Looking for a Custom Transcription?</h3>
+      <p style="margin-top: 0.4rem;" data-en="Need a specific song transcribed by ear for piano or violin? Send a request anytime." data-ko="피아노 또는 바이올린으로 연주하고 싶은 곡이 있다면 편곡·채보 신청을 남겨주세요.">Need a specific song transcribed by ear for piano or violin? Send a request anytime.</p>
+      <a href="contact.html" class="btn" data-en="Request a Sheet Music Arrangement" data-ko="악보 편곡 신청하기">Request a Sheet Music Arrangement</a>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>NimbloDINO</strong> — Be Simple, Be Nimble!</p>
+    <p style="margin-top: 0.3rem;">&copy; 2026 NimbloDINO (nimblodino.ca). All Rights Reserved.</p>
+  </footer>
+
+  <!-- Shared Language & Filter Script -->
+  <script src="script.js"></script>
+</body>
+</html>

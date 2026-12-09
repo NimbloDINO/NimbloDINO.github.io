@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Folktale Corner | NimbloDINO — Be Simple, Be Nimble</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="lang-switch">
+      <button class="lang-btn active" onclick="setLanguage(event, 'en')">English</button>
+      <button class="lang-btn" onclick="setLanguage(event, 'ko')">한국어</button>
+    </div>
+    <div class="brand-header">
+      <img src="NimbloDINO_dinosaur_V3_circular.png" alt="NimbloDINO Logo" class="brand-logo" onerror="this.style.display='none'">
+      <h1 class="brand-title">NimbloDINO</h1>
+      <p class="brand-subtitle" data-en="Be Simple, Be Nimble — Music, Folktales & Sciences" data-ko="Be Simple, Be Nimble — 음악, 전래동화 및 수학·과학 배움터">Be Simple, Be Nimble — Music, Folktales & Sciences</p>
+    </div>
+    <nav>
+      <a href="index.html" class="nav-link" data-en="Home" data-ko="홈">Home</a>
+      <a href="about.html" class="nav-link" data-en="About" data-ko="소개">About</a>
+      <a href="arrangements.html" class="nav-link" data-en="Arrangements" data-ko="편곡 & 연주">Arrangements</a>
+      <a href="sheets.html" class="nav-link" data-en="Sheet Musics" data-ko="악보 자료실">Sheet Musics</a>
+      <a href="stories.html" class="nav-link active" data-en="Folktale Corner" data-ko="전래동화 이야기">Folktale Corner</a>
+      <a href="math-science.html" class="nav-link" data-en="Math & Science" data-ko="수학 & 과학">Math & Science</a>
+      <a href="contact.html" class="nav-link" data-en="Contact Me" data-ko="문의하기">Contact Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="section-header">
+      <h2 data-en="Folktale Corner (English & Korean)" data-ko="전래동화 이야기 (영어 & 한국어)">Folktale Corner (English & Korean)</h2>
+      <div class="divider"></div>
+      <p style="max-width: 680px; margin: 0 auto;" data-en="Timeless traditional stories told in both English and Korean—perfect for bedtime listening, cultural discovery, and bilingual learners." data-ko="영어와 한국어 두 가지 언어로 들려주는 따뜻한 전통 이야기입니다. 어린이와 이중언어 학습자, 온 가족이 함께 즐겨보세요.">
+        Timeless traditional stories told in both English and Korean—perfect for bedtime listening, cultural discovery, and bilingual learners.
+      </p>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <div class="video-wrapper">
+          <iframe src="https://youtube.com" title="The Sun and the Moon" allowfullscreen></iframe>
+        </div>
+        <span class="badge">Korean Folktale · 한국 전래동화</span>
+        <h3>The Sun and the Moon (해와 달이 된 오누이)</h3>
+        <p data-en="A classic tale of courage and quick thinking, narrated clearly in both English and Korean." data-ko="지혜와 용기로 위기를 이겨낸 오누이의 이야기를 영어와 한국어 두 버전으로 감상하세요.">A classic tale of courage and quick thinking, narrated clearly in both English and Korean.</p>
+        <a href="https://youtube.com" target="_blank" class="btn">Watch in English (YouTube)</a>
+        <a href="https://youtube.com" target="_blank" class="btn btn-outline">한국어로 보기 (YouTube)</a>
+      </div>
+
+      <div class="card">
+        <div class="video-wrapper">
+          <iframe src="https://youtube.com" title="Heungbu and Nolbu" allowfullscreen></iframe>
+        </div>
+        <span class="badge">Korean Folktale · 한국 전래동화</span>
+        <h3>Heungbu and Nolbu (흥부와 놀부)</h3>
+        <p data-en="A heartwarming story about kindness, generosity, and family values told in English and Korean." data-ko="착한 마음씨와 형제애의 교훈을 담은 전통 이야기를 영어와 한국어로 만나보세요.">A heartwarming story about kindness, generosity, and family values told in English and Korean.</p>
+        <a href="https://youtube.com" target="_blank" class="btn">Watch in English (YouTube)</a>
+        <a href="https://youtube.com" target="_blank" class="btn btn-outline">한국어로 보기 (YouTube)</a>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>NimbloDINO</strong> — Be Simple, Be Nimble!</p>
+    <p style="margin-top: 0.3rem;">&copy; 2026 NimbloDINO (nimblodino.ca). All Rights Reserved.</p>
+  </footer>
+
+  <!-- Shared Language & Filter Script -->
+  <script src="script.js"></script>
+</body>
+</html>
+

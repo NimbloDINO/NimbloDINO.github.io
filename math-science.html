@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Math & Science | NimbloDINO — Be Simple, Be Nimble</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="lang-switch">
+      <button class="lang-btn active" onclick="setLanguage(event, 'en')">English</button>
+      <button class="lang-btn" onclick="setLanguage(event, 'ko')">한국어</button>
+    </div>
+    <div class="brand-header">
+      <img src="NimbloDINO_dinosaur_V3_circular.png" alt="NimbloDINO Logo" class="brand-logo" onerror="this.style.display='none'">
+      <h1 class="brand-title">NimbloDINO</h1>
+      <p class="brand-subtitle" data-en="Be Simple, Be Nimble — Music, Folktales & Sciences" data-ko="Be Simple, Be Nimble — 음악, 전래동화 및 수학·과학 배움터">Be Simple, Be Nimble — Music, Folktales & Sciences</p>
+    </div>
+    <nav>
+      <a href="index.html" class="nav-link" data-en="Home" data-ko="홈">Home</a>
+      <a href="about.html" class="nav-link" data-en="About" data-ko="소개">About</a>
+      <a href="arrangements.html" class="nav-link" data-en="Arrangements" data-ko="편곡 & 연주">Arrangements</a>
+      <a href="sheets.html" class="nav-link" data-en="Sheet Musics" data-ko="악보 자료실">Sheet Musics</a>
+      <a href="stories.html" class="nav-link" data-en="Folktale Corner" data-ko="전래동화 이야기">Folktale Corner</a>
+      <a href="math-science.html" class="nav-link active" data-en="Math & Science" data-ko="수학 & 과학">Math & Science</a>
+      <a href="contact.html" class="nav-link" data-en="Contact Me" data-ko="문의하기">Contact Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="section-header">
+      <h2 data-en="Math & Science Learning Hub" data-ko="수학 & 과학 배움터">Math & Science Learning Hub</h2>
+      <div class="divider"></div>
+      <p style="max-width: 700px; margin: 0 auto;" data-en="YouTube concept walkthroughs, clear theory notes, and downloadable practice worksheets in both English and Korean." data-ko="유튜브 개념 강의, 핵심 이론 정리, 그리고 영어와 한국어로 준비된 연습 학습지를 제공합니다.">
+        YouTube concept walkthroughs, clear theory notes, and downloadable practice worksheets in both English and Korean.
+      </p>
+    </div>
+
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterItems(event, 'all')" data-en="All Topics" data-ko="전체 과목">All Topics</button>
+      <button class="filter-btn" onclick="filterItems(event, 'math')" data-en="Mathematics" data-ko="수학">Mathematics</button>
+      <button class="filter-btn" onclick="filterItems(event, 'science')" data-en="Science" data-ko="과학">Science</button>
+    </div>
+
+    <div class="grid-2">
+      <div class="card filter-item" data-category="math">
+        <div class="video-wrapper">
+          <iframe src="https://youtube.com" title="Math Lesson" allowfullscreen></iframe>
+        </div>
+        <span class="badge">Mathematics · 수학</span>
+        <h3>Algebra & Functions (대수와 함수 기초)</h3>
+        <p data-en="Theory Note: Master core mathematical terms in both English and Korean with step-by-step visual examples." data-ko="이론 정리: 영어와 한국어 수학 용어를 동시에 익히며 핵심 개념을 단계별로 이해합니다.">
+          <strong>Theory Note:</strong> Master core mathematical terms in both English and Korean with step-by-step visual examples.
+        </p>
+        <div>
+          <a href="https://youtube.com" target="_blank" class="btn">YouTube Video</a>
+          <a href="worksheets/math-algebra-en.pdf" target="_blank" class="btn btn-outline">Worksheet (EN)</a>
+          <a href="worksheets/math-algebra-ko.pdf" target="_blank" class="btn btn-outline">학습지 (한국어)</a>
+        </div>
+      </div>
+
+      <div class="card filter-item" data-category="science">
+        <div class="video-wrapper">
+          <iframe src="https://youtube.com" title="Science Lesson" allowfullscreen></iframe>
+        </div>
+        <span class="badge">Science · 과학</span>
+        <h3>Forces, Energy & Matter (힘, 에너지와 물질)</h3>
+        <p data-en="Theory Note: Clear breakdown of fundamental science principles with bilingual vocabulary and practice problems." data-ko="이론 정리: 기초 과학 원리를 쉬운 예시와 한·영 핵심 어휘로 정리한 학습 자료입니다.">
+          <strong>Theory Note:</strong> Clear breakdown of fundamental science principles with bilingual vocabulary and practice problems.
+        </p>
+        <div>
+          <a href="https://youtube.com" target="_blank" class="btn">YouTube Video</a>
+          <a href="worksheets/science-energy-en.pdf" target="_blank" class="btn btn-outline">Worksheet (EN)</a>
+          <a href="worksheets/science-energy-ko.pdf" target="_blank" class="btn btn-outline">학습지 (한국어)</a>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>NimbloDINO</strong> — Be Simple, Be Nimble!</p>
+    <p style="margin-top: 0.3rem;">&copy; 2026 NimbloDINO (nimblodino.ca). All Rights Reserved.</p>
+  </footer>
+
+  <!-- Shared Language & Filter Script -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Me | NimbloDINO — Be Simple, Be Nimble</title>
+  <link rel="preconnect" href="https://googleapis.com">
+  <link rel="preconnect" href="https://gstatic.com" crossorigin>
+  <link href="https://googleapis.com" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="lang-switch">
+      <button class="lang-btn active" onclick="setLanguage(event, 'en')">English</button>
+      <button class="lang-btn" onclick="setLanguage(event, 'ko')">한국어</button>
+    </div>
+    <div class="brand-header">
+      <img src="NimbloDINO_dinosaur_V3_circular.png" alt="NimbloDINO Logo" class="brand-logo" onerror="this.style.display='none'">
+      <h1 class="brand-title">NimbloDINO</h1>
+      <p class="brand-subtitle" data-en="Be Simple, Be Nimble — Music, Folktales & Sciences" data-ko="Be Simple, Be Nimble — 음악, 전래동화 및 수학·과학 배움터">Be Simple, Be Nimble — Music, Folktales & Sciences</p>
+    </div>
+    <nav>
+      <a href="index.html" class="nav-link" data-en="Home" data-ko="홈">Home</a>
+      <a href="about.html" class="nav-link" data-en="About" data-ko="소개">About</a>
+      <a href="arrangements.html" class="nav-link" data-en="Arrangements" data-ko="편곡 & 연주">Arrangements</a>
+      <a href="sheets.html" class="nav-link" data-en="Sheet Musics" data-ko="악보 자료실">Sheet Musics</a>
+      <a href="stories.html" class="nav-link" data-en="Folktale Corner" data-ko="전래동화 이야기">Folktale Corner</a>
+      <a href="math-science.html" class="nav-link" data-en="Math & Science" data-ko="수학 & 과학">Math & Science</a>
+      <a href="contact.html" class="nav-link active" data-en="Contact Me" data-ko="문의하기">Contact Me</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="section-header">
+      <h2 data-en="Contact & Arrangement Requests" data-ko="문의 및 악보 편곡 신청">Contact & Arrangement Requests</h2>
+      <div class="divider"></div>
+      <p style="max-width: 650px; margin: 0 auto;" data-en="Have a song you would like transcribed by ear, a question about Math & Science worksheets, or a collaboration idea? Send a message below." data-ko="절대음감 채보·편곡을 신청하고 싶은 곡이 있거나, 수학·과학 학습지 및 협업에 대한 문의가 있다면 아래 양식으로 연락해 주세요.">
+        Have a song you would like transcribed by ear, a question about Math & Science worksheets, or a collaboration idea? Send a message below.
+      </p>
+    </div>
+
+    <div class="contact-box">
+      <form action="mailto:contact@nimblodino.ca" method="post" enctype="text/plain">
+        <div class="form-group">
+          <label data-en="Your Name / 성함" data-ko="성함">Your Name / 성함</label>
+          <input type="text" name="name" required />
+        </div>
+        <div class="form-group">
+          <label data-en="Email Address / 이메일" data-ko="이메일">Email Address / 이메일</label>
+          <input type="email" name="email" required />
+        </div>
+        <div class="form-group">
+          <label data-en="Topic / 문의 유형" data-ko="문의 유형">Topic / 문의 유형</label>
+          <select name="topic">
+            <option value="Sheet Music Transcription Request">Perfect-Pitch Sheet Music Request / 악보 채보·편곡 신청</option>
+            <option value="Folktale Corner">Folktale Corner / 전래동화 문의</option>
+            <option value="Math & Science">Math & Science Worksheets / 수학·과학 학습 문의</option>
+            <option value="General">General Inquiry / 기타 문의</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label data-en="Message / 내용" data-ko="내용">Message / 내용</label>
+          <textarea name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn" style="width: 100%; margin-right: 0;" data-en="Send Message" data-ko="메시지 보내기">Send Message</button>
+      </form>
+    </div>
+  </main>
+
+  <footer>
+    <p><strong>NimbloDINO</strong> — Be Simple, Be Nimble!</p>
+    <p style="margin-top: 0.3rem;">&copy; 2026 NimbloDINO (nimblodino.ca). All Rights Reserved.</p>
+  </footer>
+
+  <!-- Shared Language & Filter Script -->
+  <script src="script.js"></script>
+</body>
+</html>
+
