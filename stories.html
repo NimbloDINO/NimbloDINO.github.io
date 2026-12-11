@@ -8,7 +8,59 @@
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+
+
+  <!-- CSS -->
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Faint background image at the bottom layer */
+    .watermark-img {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%); /* Centers the image on screen */
+      width: 800px; /*100vw for fit to page. Adjust this number to make it bigger or smaller */
+      height: auto; /*100vh for fit to page. Keeps the piano proportions from stretching */
+      opacity: 0.03; /*makes the image fainter in the background*/
+      z-index: 0;
+      pointer-events: none;
+    }
+
+
+    .arrangements-container {
+      position: relative;
+      padding: 30px 20px;
+    }
+
+    /* Solid box that hides the piano image underneath your text */
+    .content-box {
+      position: relative;
+      z-index: 2;                 /* Sits above the watermark image */
+      background-color: rgba(255, 255, 255, 0.90); /* 90% white, 10% see-through */
+      padding: 25px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      transition: background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    /* Hover state: stays 100% solid so the background image never shows through */
+    .content-box:hover {
+      background-color: rgba(255, 255, 255, 0.95); /* Slightly more solid on hover for easy*/
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+    }
+
+    .content-box:last-child {
+      margin-bottom: 0;
+    }
+  </style>
 </head>
+
+
 <body>
   <header>
     <div class="lang-switch">
@@ -22,28 +74,36 @@
     </div>
     <nav>
       <a href="index.html" class="nav-link" data-en="Home" data-ko="홈">Home</a>
-      <a href="about.html" class="nav-link" data-en="About" data-ko="소개">About</a>
       <a href="arrangements.html" class="nav-link" data-en="Arrangements" data-ko="편곡 & 연주">Arrangements</a>
-      <a href="sheets.html" class="nav-link" data-en="Sheet Musics" data-ko="악보 자료실">Sheet Musics</a>
-      <a href="stories.html" class="nav-link active" data-en="Folktale Corner" data-ko="전래동화 이야기">Folktale Corner</a>
+      <a href="stories.html" class="nav-link" data-en="Folktale Corner" data-ko="전래동화 이야기">Folktale Corner</a>
       <a href="math-science.html" class="nav-link" data-en="Math & Science" data-ko="수학 & 과학">Math & Science</a>
       <a href="contact.html" class="nav-link" data-en="Contact Me" data-ko="문의하기">Contact Me</a>
     </nav>
   </header>
+  
 
   <main>
-    <div class="section-header">
-      <h2 data-en="Folktale Corner (English & Korean)" data-ko="전래동화 이야기 (영어 & 한국어)">Folktale Corner (English & Korean)</h2>
-      <div class="divider"></div>
-      <p style="max-width: 680px; margin: 0 auto;" data-en="Timeless traditional stories told in both English and Korean. Perfect for people interested in learning English or Korean." data-ko="영어와 한국어로 들려주는 전래동화. 영어나 한국어를 배우고 싶은 분들께 안성맞춤입니다."></p>
+    <div class="content-box">
+      <div class="section-header">
+        <h2 data-en="Folktale Corner" data-ko="전래동화 이야기"></h2>
+        <div class="divider"></div>
+        <p style="max-width: 680px; margin: 0 auto;" data-en="Timeless traditional stories told in multiple languages for people interested in learning different cultures and languages." data-ko="이야기를 통해 다양한 문화와 언어를 배우고 싶은 분들께 안성맞춤입니다."></p>
+      </div>  
+   
+      
+    <div id="arrangements" class="arrangements-container">
+      <!-- Faint background image -->
+      <img src="images/Korean_tiger_Joseon.png" alt="Tiger Watermark" class="watermark-img">
     </div>
 
+        <!--
     <div class="filter-bar">
       <button type="button" class="filter-btn active" data-filter="all" data-en="All Stories" data-ko="전체">All Arrangements</button>
       <button type="button" class="filter-btn" data-filter="korean" data-en="Korean Stories" data-ko="한국 전래동화">Piano</button>
       <button type="button" class="filter-btn" data-filter="english" data-en="English Stories" data-ko="영어권 전래동화">Violin</button>
     </div>
-
+    -->
+    
     <div class="grid-2">
       <div class="card filter-item" data-category="korean">
         <span class="badge">Korean Folktale · 한국 전래동화</span>
@@ -61,6 +121,9 @@
         <a href="https://youtu.be/UsFqWZJZHgo?si=lCnBAa-55Mr3MYVe" target="_blank" class="btn btn-outline" data-en="Watch in Korean (YouTube)" data-ko="한국어로 보기 (YouTube)"></a>
       </div>
     </div>
+  </div>
+  </main>
+
 
   <footer>
     <p><strong>NimbloDINO</strong> — Be Simple, Be Nimble!</p>

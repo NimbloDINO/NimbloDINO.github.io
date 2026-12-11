@@ -8,7 +8,59 @@
   <link rel="preconnect" href="https://gstatic.com" crossorigin>
   <link href="https://googleapis.com" rel="stylesheet">
   <link rel="stylesheet" href="style.css" />
+
+  
+  <!-- CSS -->
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Faint background image at the bottom layer */
+    .watermark-img {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%); /* Centers the image on screen */
+      width: 1500px; /*100vw for fit to page. Adjust this number to make it bigger or smaller */
+      height: auto; /*100vh for fit to page. Keeps the piano proportions from stretching */
+      opacity: 0.03; /*makes the image fainter in the background*/
+      z-index: 0;
+      pointer-events: none;
+    }
+
+
+    .arrangements-container {
+      position: relative;
+      padding: 30px 20px;
+    }
+
+    /* Solid box that hides the piano image underneath your text */
+    .content-box {
+      position: relative;
+      z-index: 2;                 /* Sits above the watermark image */
+      background-color: rgba(255, 255, 255, 0.90); /* 90% white, 10% see-through */
+      padding: 25px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+      transition: background-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    /* Hover state: stays 100% solid so the background image never shows through */
+    .content-box:hover {
+      background-color: rgba(255, 255, 255, 0.95); /* Slightly more solid on hover for easy*/
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.14);
+    }
+
+    .content-box:last-child {
+      margin-bottom: 0;
+    }
+  </style>
 </head>
+
+
 <body>
   <header>
     <div class="lang-switch">
@@ -22,28 +74,34 @@
     </div>
     <nav>
       <a href="index.html" class="nav-link" data-en="Home" data-ko="홈">Home</a>
-      <a href="about.html" class="nav-link" data-en="About" data-ko="소개">About</a>
       <a href="arrangements.html" class="nav-link" data-en="Arrangements" data-ko="편곡 & 연주">Arrangements</a>
-      <a href="sheets.html" class="nav-link" data-en="Sheet Musics" data-ko="악보 자료실">Sheet Musics</a>
       <a href="stories.html" class="nav-link" data-en="Folktale Corner" data-ko="전래동화 이야기">Folktale Corner</a>
-      <a href="math-science.html" class="nav-link active" data-en="Math & Science" data-ko="수학 & 과학">Math & Science</a>
+      <a href="math-science.html" class="nav-link" data-en="Math & Science" data-ko="수학 & 과학">Math & Science</a>
       <a href="contact.html" class="nav-link" data-en="Contact Me" data-ko="문의하기">Contact Me</a>
     </nav>
   </header>
 
   <main>
-    <div class="section-header">
+    <div class="content-box">
+      <div class="section-header">
       <h2 data-en="Math & Science Learning Hub" data-ko="수학 & 과학 배움터">Math & Science Learning Hub</h2>
       <div class="divider"></div>
       <p style="max-width: 700px; margin: 0 auto;" data-en="Math and Science concepts and experiments explained in English and Korean with downloadable practice worksheets." data-ko="영어와 한국어로 알기 쉽게 설명하는 수학·과학 개념과 실험, 그리고 다운로드 가능한 연습 문제를 제공합니다."></p>
     </div>
+    
+    <div id="arrangements" class="arrangements-container">
+      <!-- Faint background image -->
+      <img src="images/Atom-Black.svg" alt="Tiger Watermark" class="watermark-img">
+    </div>
 
+    <!--
     <div class="filter-bar">
       <button type="button" class="filter-btn active" data-filter="all" data-en="All Topics" data-ko="전체 과목">All Topics</button>
       <button type="button" class="filter-btn" data-filter="math" data-en="Mathematics" data-ko="수학">Mathematics</button>
       <button type="button" class="filter-btn" data-filter="science" data-en="Science" data-ko="과학">Science</button>
       <button type="button" class="filter-btn" data-filter="experiments" data-en="Experiments" data-ko="실험">Experiments</button>
     </div>
+    -->
 
     <div class="grid-1">
       <div class="card filter-item" data-category="math">
@@ -52,16 +110,14 @@
         <p data-en="Master core mathematical terms in both English and Korean with step-by-step visual examples." data-ko="이론 정리: 영어와 한국어 수학 용어를 동시에 익히며 핵심 개념을 단계별로 이해합니다."></p>
           <a href="https://youtu.be/Blff0cscNiQ?si=TnY7I9dt2CbMXAts" target="_blank" class="btn" data-en="Watch in YouTube" data-ko="유튜브 보기"></a>
         </div>
-      </div>
 
       <div class="card filter-item" data-category="math">
         <span class="badge">Mathematics · 수학</span>
         <h3 data-en="[Canadian Math for Study Abroad Lecture 2] Canada Classroom Math English" data-ko="[캐나다 유학 수학 2강] 수식을 영어로 읽는 방법 & 실수 체계 필수 영어 표현 (수학의 정석 10-가 3단원)"></h3>
         <p data-en="Covers the essential expressions for reading mathematical formulas aloud in English to help follow teacher's explanations and ask questions in Canadian high school math classes." data-ko="캐나다 고등학교 수학 수업 시간에 선생님의 설명을 정확히 알아듣고, 질문이나 발표를 할 때 바로 사용할 수 있는 수식을 영어로 읽는 필수 표현과 수학의 정석 10-가 3단원 실수 체계 (Real Number Systems)의 시험 빈출 영어 문장을 정리한 두 번째 영상입니다."></p>
           <a href="https://youtu.be/wPwJSgM83xI?si=t0RFPo9svJOAo2gZ" target="_blank" class="btn" data-en="Watch in YouTube" data-ko="유튜브 보기"></a>
-        </div>
       </div>
-
+      
       <div class="card filter-item" data-category="math">
         <span class="badge">Mathematics · 수학</span>
         <h3 data-en="[Canadian Math for Study Abroad Lecture 3] Essential English Expressions for Polynomial Operations & FOIL Expansion" data-ko="[캐나다 유학 수학 3강] 다항식의 연산 필수 영어 표현 & FOIL 전개 (수학의 정석 10-가 5단원)"></h3>
